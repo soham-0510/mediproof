@@ -12,3 +12,5 @@ uvicorn backend.main:app --reload
 {
   "claim": "Drinking bleach cures COVID-19"
 }
+
+.\.venv\Scripts\Activate.ps1
